@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-13T10:47:29.665679",
-  "total_count": 36,
+  "last_updated": "2026-12-14T11:31:26.663375",
+  "total_count": 63,
   "real_scraped_banks": 6,
   "banks": [
     "中國信託",
@@ -11,7 +11,7 @@
     "LINE Bank"
   ],
   "summary": {
-    "中國信託": 3,
+    "中國信託": 30,
     "國泰世華": 6,
     "玉山銀行": 3,
     "台新銀行": 12,
@@ -21,50 +21,375 @@
   "offers": [
     {
       "bank": "中國信託",
-      "title": "LINE Pay 卡最高享 16% LINE POINTS 回饋",
-      "description": "中信 LINE Pay 聯名卡，指定通路消費最高享 16% LINE POINTS 回饋",
-      "category": "點數紅利",
+      "title": "預約個人理財",
+      "description": "/twrbo-application/ag003/010",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717153"
+    },
+    {
+      "bank": "中國信託",
+      "title": "預約個人理財",
+      "description": "/twrbo-application/ag003/020",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717171"
+    },
+    {
+      "bank": "中國信託",
+      "title": "預約個人理財",
+      "description": "/twrbo-application/ag003/030",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717179"
+    },
+    {
+      "bank": "中國信託",
+      "title": "信貸專人回電",
+      "description": "/twrbo-application/ag005/010",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717188"
+    },
+    {
+      "bank": "中國信託",
+      "title": "信貸專人回電",
+      "description": "/twrbo-application/ag005/020",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717213"
+    },
+    {
+      "bank": "中國信託",
+      "title": "房貸專人回電",
+      "description": "/twrbo-application/ag006/010",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717230"
+    },
+    {
+      "bank": "中國信託",
+      "title": "房貸專人回電",
+      "description": "/twrbo-application/ag006/020",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717243"
+    },
+    {
+      "bank": "中國信託",
+      "title": "一般保險與我連絡",
+      "description": "/twrbo-application/ag007/010",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717258"
+    },
+    {
+      "bank": "中國信託",
+      "title": "LINE保險專人聯絡",
+      "description": "/twrbo-application/ag008/010",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717271"
+    },
+    {
+      "bank": "中國信託",
+      "title": "LINE保險專人聯絡",
+      "description": "/twrbo-application/ag008/020",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717282"
+    },
+    {
+      "bank": "中國信託",
+      "title": "服務據點",
+      "description": "/twrbo-general/qu002/010",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717293"
+    },
+    {
+      "bank": "中國信託",
+      "title": "服務據點",
+      "description": "/twrbo-general/qu002/011",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717304"
+    },
+    {
+      "bank": "中國信託",
+      "title": "服務據點",
+      "description": "/twrbo-general/qu002/012",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717314"
+    },
+    {
+      "bank": "中國信託",
+      "title": "服務據點",
+      "description": "/twrbo-general/qu002/013",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717325"
+    },
+    {
+      "bank": "中國信託",
+      "title": "服務據點",
+      "description": "/twrbo-general/qu002/014",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717335"
+    },
+    {
+      "bank": "中國信託",
+      "title": "服務據點",
+      "description": "/twrbo-general/qu002/020",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717346"
+    },
+    {
+      "bank": "中國信託",
+      "title": "服務據點",
+      "description": "/twrbo-general/qu002/021",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717358"
+    },
+    {
+      "bank": "中國信託",
+      "title": "服務據點",
+      "description": "/twrbo-general/qu002/022",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717364"
+    },
+    {
+      "bank": "中國信託",
+      "title": "服務據點",
+      "description": "/twrbo-general/qu002/023",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717371"
+    },
+    {
+      "bank": "中國信託",
+      "title": "服務據點",
+      "description": "/twrbo-general/qu002/024",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717377"
+    },
+    {
+      "bank": "中國信託",
+      "title": "服務據點",
+      "description": "/twrbo-general/qu002/025",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717386"
+    },
+    {
+      "bank": "中國信託",
+      "title": "服務據點",
+      "description": "/twrbo-general/qu002/030",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717392"
+    },
+    {
+      "bank": "中國信託",
+      "title": "服務據點",
+      "description": "/twrbo-general/qu002/040",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717398"
+    },
+    {
+      "bank": "中國信託",
+      "title": "信用卡刷卡優惠",
+      "description": "/twrbo-card/qu021/010",
+      "category": "其他優惠",
       "start_date": "",
       "end_date": "",
       "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
       "image_url": "",
       "tags": [
-        "LINE POINTS",
-        "回饋",
-        "聯名卡"
+        "優惠"
       ],
-      "scraped_at": "2026-12-13T10:46:12.225822"
+      "scraped_at": "2026-12-14T11:30:05.717405"
     },
     {
       "bank": "中國信託",
-      "title": "海外消費享 3% 現金回饋",
-      "description": "指定中信卡海外消費享 3% 現金回饋",
-      "category": "現金回饋",
+      "title": "信用卡刷卡優惠",
+      "description": "/twrbo-card/qu021/011",
+      "category": "其他優惠",
       "start_date": "",
       "end_date": "",
-      "url": "https://www.ctbcbank.com",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
       "image_url": "",
       "tags": [
-        "海外",
-        "現金",
-        "回饋"
+        "優惠"
       ],
-      "scraped_at": "2026-12-13T10:46:12.225833"
+      "scraped_at": "2026-12-14T11:30:05.717411"
     },
     {
       "bank": "中國信託",
-      "title": "四大超商消費享 5% 回饋",
-      "description": "7-11、全家、萊爾富、OK 四大超商消費享 5% 現金回饋",
-      "category": "生活娛樂",
+      "title": "信用卡刷卡優惠",
+      "description": "/twrbo-card/qu021/012",
+      "category": "其他優惠",
       "start_date": "",
       "end_date": "",
-      "url": "https://www.ctbcbank.com",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
       "image_url": "",
       "tags": [
-        "超商",
-        "回饋"
+        "優惠"
       ],
-      "scraped_at": "2026-12-13T10:46:12.225835"
+      "scraped_at": "2026-12-14T11:30:05.717417"
+    },
+    {
+      "bank": "中國信託",
+      "title": "信用卡刷卡優惠",
+      "description": "/twrbo-card/qu021/020",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [
+        "優惠"
+      ],
+      "scraped_at": "2026-12-14T11:30:05.717424"
+    },
+    {
+      "bank": "中國信託",
+      "title": "信用卡刷卡優惠",
+      "description": "/twrbo-card/qu021/021",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [
+        "優惠"
+      ],
+      "scraped_at": "2026-12-14T11:30:05.717430"
+    },
+    {
+      "bank": "中國信託",
+      "title": "信用卡刷卡優惠",
+      "description": "/twrbo-card/qu021/030",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [
+        "優惠"
+      ],
+      "scraped_at": "2026-12-14T11:30:05.717436"
+    },
+    {
+      "bank": "中國信託",
+      "title": "商店線上申請",
+      "description": "/twrbo-card/ot005/010",
+      "category": "其他優惠",
+      "start_date": "",
+      "end_date": "",
+      "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_offer/cc_special_offer.html",
+      "image_url": "",
+      "tags": [],
+      "scraped_at": "2026-12-14T11:30:05.717471"
     },
     {
       "bank": "國泰世華",
@@ -80,7 +405,7 @@
         "OPEN錢包",
         "OPENPOINT"
       ],
-      "scraped_at": "2026-12-13T10:46:40.147090"
+      "scraped_at": "2026-12-14T11:30:34.164841"
     },
     {
       "bank": "國泰世華",
@@ -96,7 +421,7 @@
         "CUBE",
         "回饋"
       ],
-      "scraped_at": "2026-12-13T10:46:40.147102"
+      "scraped_at": "2026-12-14T11:30:34.164850"
     },
     {
       "bank": "國泰世華",
@@ -111,7 +436,7 @@
         "CUBE",
         "回饋"
       ],
-      "scraped_at": "2026-12-13T10:46:40.147104"
+      "scraped_at": "2026-12-14T11:30:34.164853"
     },
     {
       "bank": "國泰世華",
@@ -126,7 +451,7 @@
         "Costco",
         "現金"
       ],
-      "scraped_at": "2026-12-13T10:46:40.147105"
+      "scraped_at": "2026-12-14T11:30:34.164855"
     },
     {
       "bank": "國泰世華",
@@ -141,7 +466,7 @@
         "大樹藥局",
         "小樹點"
       ],
-      "scraped_at": "2026-12-13T10:46:40.147108"
+      "scraped_at": "2026-12-14T11:30:34.164856"
     },
     {
       "bank": "國泰世華",
@@ -157,7 +482,7 @@
         "網購",
         "小樹點"
       ],
-      "scraped_at": "2026-12-13T10:46:40.147109"
+      "scraped_at": "2026-12-14T11:30:34.164858"
     },
     {
       "bank": "玉山銀行",
@@ -172,7 +497,7 @@
         "Pi幣",
         "行動支付"
       ],
-      "scraped_at": "2026-12-13T10:46:52.141550"
+      "scraped_at": "2026-12-14T11:30:45.848966"
     },
     {
       "bank": "玉山銀行",
@@ -187,7 +512,7 @@
         "超商",
         "外送"
       ],
-      "scraped_at": "2026-12-13T10:46:52.141558"
+      "scraped_at": "2026-12-14T11:30:45.848975"
     },
     {
       "bank": "玉山銀行",
@@ -202,7 +527,7 @@
         "網購",
         "回饋"
       ],
-      "scraped_at": "2026-12-13T10:46:52.141560"
+      "scraped_at": "2026-12-14T11:30:45.848977"
     },
     {
       "bank": "台新銀行",
@@ -214,7 +539,7 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/I",
       "image_url": "",
       "tags": [],
-      "scraped_at": "2026-12-13T10:47:04.108794"
+      "scraped_at": "2026-12-14T11:30:59.606126"
     },
     {
       "bank": "台新銀行",
@@ -226,7 +551,7 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/I",
       "image_url": "",
       "tags": [],
-      "scraped_at": "2026-12-13T10:47:04.118068"
+      "scraped_at": "2026-12-14T11:30:59.618068"
     },
     {
       "bank": "台新銀行",
@@ -238,7 +563,7 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/I",
       "image_url": "",
       "tags": [],
-      "scraped_at": "2026-12-13T10:47:04.126323"
+      "scraped_at": "2026-12-14T11:30:59.629317"
     },
     {
       "bank": "台新銀行",
@@ -250,7 +575,7 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/I",
       "image_url": "",
       "tags": [],
-      "scraped_at": "2026-12-13T10:47:04.149298"
+      "scraped_at": "2026-12-14T11:30:59.656381"
     },
     {
       "bank": "台新銀行",
@@ -262,7 +587,7 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/I",
       "image_url": "",
       "tags": [],
-      "scraped_at": "2026-12-13T10:47:04.158377"
+      "scraped_at": "2026-12-14T11:30:59.668096"
     },
     {
       "bank": "台新銀行",
@@ -274,7 +599,7 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/I",
       "image_url": "",
       "tags": [],
-      "scraped_at": "2026-12-13T10:47:04.165820"
+      "scraped_at": "2026-12-14T11:30:59.678527"
     },
     {
       "bank": "台新銀行",
@@ -286,7 +611,7 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/I",
       "image_url": "",
       "tags": [],
-      "scraped_at": "2026-12-13T10:47:04.173960"
+      "scraped_at": "2026-12-14T11:30:59.689188"
     },
     {
       "bank": "台新銀行",
@@ -298,7 +623,7 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/I",
       "image_url": "",
       "tags": [],
-      "scraped_at": "2026-12-13T10:47:04.181974"
+      "scraped_at": "2026-12-14T11:30:59.699548"
     },
     {
       "bank": "台新銀行",
@@ -310,7 +635,7 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/I",
       "image_url": "",
       "tags": [],
-      "scraped_at": "2026-12-13T10:47:04.189505"
+      "scraped_at": "2026-12-14T11:30:59.709240"
     },
     {
       "bank": "台新銀行",
@@ -324,7 +649,7 @@
       "tags": [
         "回饋"
       ],
-      "scraped_at": "2026-12-13T10:47:04.197080"
+      "scraped_at": "2026-12-14T11:30:59.719181"
     },
     {
       "bank": "台新銀行",
@@ -336,7 +661,7 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/I",
       "image_url": "",
       "tags": [],
-      "scraped_at": "2026-12-13T10:47:04.204343"
+      "scraped_at": "2026-12-14T11:30:59.729296"
     },
     {
       "bank": "台新銀行",
@@ -348,7 +673,7 @@
       "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/offerList/I",
       "image_url": "",
       "tags": [],
-      "scraped_at": "2026-12-13T10:47:04.212064"
+      "scraped_at": "2026-12-14T11:30:59.739037"
     },
     {
       "bank": "永豐銀行",
@@ -363,7 +688,7 @@
         "海外",
         "回饋"
       ],
-      "scraped_at": "2026-12-13T10:47:14.534311"
+      "scraped_at": "2026-12-14T11:31:10.632647"
     },
     {
       "bank": "永豐銀行",
@@ -378,7 +703,7 @@
         "加密貨幣",
         "回饋"
       ],
-      "scraped_at": "2026-12-13T10:47:14.534321"
+      "scraped_at": "2026-12-14T11:31:10.632659"
     },
     {
       "bank": "永豐銀行",
@@ -393,7 +718,7 @@
         "超市",
         "生鮮"
       ],
-      "scraped_at": "2026-12-13T10:47:14.534322"
+      "scraped_at": "2026-12-14T11:31:10.632662"
     },
     {
       "bank": "LINE Bank",
@@ -408,7 +733,7 @@
         "優惠",
         "LINE POINTS"
       ],
-      "scraped_at": "2026-12-13T10:47:27.536540"
+      "scraped_at": "2026-12-14T11:31:24.482462"
     },
     {
       "bank": "LINE Bank",
@@ -420,7 +745,7 @@
       "url": "https://event.linebank.com.tw/marketing/cobrandcards/",
       "image_url": "",
       "tags": [],
-      "scraped_at": "2026-12-13T10:47:27.548995"
+      "scraped_at": "2026-12-14T11:31:24.500196"
     },
     {
       "bank": "LINE Bank",
@@ -432,7 +757,7 @@
       "url": "https://event.linebank.com.tw/marketing/cobrandcards/",
       "image_url": "",
       "tags": [],
-      "scraped_at": "2026-12-13T10:47:27.562355"
+      "scraped_at": "2026-12-14T11:31:24.518571"
     },
     {
       "bank": "LINE Bank",
@@ -447,7 +772,7 @@
         "回饋",
         "滿額"
       ],
-      "scraped_at": "2026-12-13T10:47:27.574553"
+      "scraped_at": "2026-12-14T11:31:24.534471"
     },
     {
       "bank": "LINE Bank",
@@ -459,7 +784,7 @@
       "url": "https://event.linebank.com.tw/marketing/cobrandcards/",
       "image_url": "",
       "tags": [],
-      "scraped_at": "2026-12-13T10:47:27.586323"
+      "scraped_at": "2026-12-14T11:31:24.551080"
     },
     {
       "bank": "LINE Bank",
@@ -473,7 +798,7 @@
       "tags": [
         "優惠"
       ],
-      "scraped_at": "2026-12-13T10:47:27.598613"
+      "scraped_at": "2026-12-14T11:31:24.567664"
     },
     {
       "bank": "LINE Bank",
@@ -487,7 +812,7 @@
       "tags": [
         "免費"
       ],
-      "scraped_at": "2026-12-13T10:47:27.610909"
+      "scraped_at": "2026-12-14T11:31:24.583922"
     },
     {
       "bank": "LINE Bank",
@@ -499,7 +824,7 @@
       "url": "https://event.linebank.com.tw/marketing/cobrandcards/",
       "image_url": "",
       "tags": [],
-      "scraped_at": "2026-12-13T10:47:27.623626"
+      "scraped_at": "2026-12-14T11:31:24.600743"
     },
     {
       "bank": "LINE Bank",
@@ -511,7 +836,7 @@
       "url": "https://event.linebank.com.tw/marketing/cobrandcards/",
       "image_url": "",
       "tags": [],
-      "scraped_at": "2026-12-13T10:47:27.635537"
+      "scraped_at": "2026-12-14T11:31:24.617260"
     }
   ]
 }
